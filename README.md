@@ -1,4 +1,6 @@
-# GoVentes BI
+<div align='center'>
+
+# Business Intelligence: ETL and Data Warehouse
 
 End-to-end Business Intelligence project: an SSIS ETL pipeline that loads sales data from an operational SQL Server database into a staging area, a data warehouse and a star-schema data mart, ready for reporting in Power BI.
 
@@ -15,6 +17,8 @@ goventes (OLTP)  →  GoVentes_STG  →  GoVentes_DWH  →  GoVentes_DM  →  Po
 | Staging | `GoVentes_STG` | Raw copy of the source tables; purged after each load |
 | Data Warehouse | `GoVentes_DWH` | Incremental load with `MERGE` (upsert) |
 | Data Mart | `GoVentes_DM` | Star schema: `FactSales` + dimensions |
+
+</div>
 
 ## ETL package (`ssis/Package.dtsx`)
 
