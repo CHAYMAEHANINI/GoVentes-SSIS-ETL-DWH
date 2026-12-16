@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="CHAYMAE_HANINI.GoVentes_STG"
+  DTS:DTSID="{B28199DE-860D-44E3-93FD-8B04E7D05492}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=CHAYMAE_HANINI;Initial Catalog=GoVentes_STG;Provider=MSOLEDBSQL19.1;Integrated Security=SSPI;Trust Server Certificate=True;Application Name=SSIS-GoVentes_Staging_ETL-{B28199DE-860D-44E3-93FD-8B04E7D05492}CHAYMAE_HANINI.GoVentes_STG;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

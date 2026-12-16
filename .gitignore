@@ -1,0 +1,14 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.dtproj.user
+# SSIS build output
+obj/
+bin/
+*.ispac
+# Power BI cache
+*.pbix.tmp
+# OS
+.DS_Store
+Thumbs.db
