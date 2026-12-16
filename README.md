@@ -15,14 +15,11 @@ End-to-end Business Intelligence project: an SSIS ETL pipeline that loads sales 
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
 </p>
 
-<div align='center'>
+
 
 ## Architecture
+![Architecture](docs/images/architecture.png)
 
-```
-goventes (OLTP)  →  GoVentes_STG  →  GoVentes_DWH  →  GoVentes_DM  →  Power BI
-   source            staging          warehouse         data mart       reporting
-```
 
 | Layer | Database | Role |
 |---|---|---|
