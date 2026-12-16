@@ -6,7 +6,7 @@ End-to-end Business Intelligence project: an SSIS ETL pipeline that loads sales 
 
 </div>
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
