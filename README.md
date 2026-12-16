@@ -4,6 +4,8 @@
 
 End-to-end Business Intelligence project: an SSIS ETL pipeline that loads sales data from an operational SQL Server database into a staging area, a data warehouse and a star-schema data mart, ready for reporting in Power BI.
 
+</div>
+
 ## 🛠️ Tech Stack
 
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
@@ -14,7 +16,7 @@ End-to-end Business Intelligence project: an SSIS ETL pipeline that loads sales 
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-
+<div align='center'>
 
 ## Architecture
 
