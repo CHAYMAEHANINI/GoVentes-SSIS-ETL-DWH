@@ -1,0 +1,25 @@
+USE [GoVentes_DM]
+GO
+
+/****** Object:  Table [dbo].[DimRetailerContact]    Script Date: 12/17/2026 12:29:41 AM ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE TABLE [dbo].[DimRetailerContact](
+	[sk_RetailerContact] [int] IDENTITY(1,1) NOT NULL,
+	[RETAILER_CONTACT_CODE] [int] NOT NULL,
+	[FIRST_NAME] [nvarchar](100) NULL,
+	[LAST_NAME] [nvarchar](100) NULL,
+	[RETAILER_SITE_CODE] [int] NULL,
+	[EMAIL] [nvarchar](255) NULL,
+PRIMARY KEY CLUSTERED 
+(
+	[sk_RetailerContact] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+
+
