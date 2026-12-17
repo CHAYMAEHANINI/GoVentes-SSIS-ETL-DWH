@@ -23,7 +23,7 @@ End-to-end Business Intelligence project: an **SSIS ETL pipeline** that loads sa
 6. [Repository structure](#repository-structure)
 7. [How to run](#how-to-run)
 8. [Key findings](#key-findings)
-9. [Known limitations and next steps](#known-limitations-and-next-steps)
+
 
 ## Project overview
 
@@ -156,13 +156,7 @@ Values computed from the project data:
 - **Margin:** the margin rate is almost identical across branches (40.5 % to 41.8 %) but varies strongly by **product type (31.5 % to 65.7 %)** and by **brand (30.8 % to 67.9 %)**; pricing and product mix, not geography, drive profitability.
 - **Data quality:** 2,113 order lines (0.5 %) are sold below unit cost; 1 order line references a product that is missing from the product table, so it has no product in the data mart.
 
-## Known limitations and next steps
 
-- **Codes without labels.** Product type, brand and country exist only as numeric codes in the source, so the dashboard shows codes. Adding the lookup tables (product type, brand, country) to the source, the warehouse and the dimensions would give readable names and enable a map by country.
-- **Retailer and channel are not in the data mart.** The retailer name and the order method (one method represents about 79 % of sales) are in `order_header` but not in a dimension; adding `DimRetailer` and `DimOrderMethod` would allow customer and channel analysis.
-- **Orphan product.** One order line has no matching product; consider an "Unknown" member in `DimProduct` instead of a null surrogate key.
-- **Automation.** Deploy the package to the SSIS catalog and schedule it with SQL Server Agent; add row-count reconciliation between layers.
-- **Environment.** Replace the hard-coded server name and file paths with package parameters.
 
 ## Tech stack
 
