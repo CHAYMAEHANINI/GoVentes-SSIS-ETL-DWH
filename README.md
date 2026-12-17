@@ -43,9 +43,9 @@ The package is organised in sequence containers:
 
 ```
 ssis/      SSIS project (package, parameters, connection managers)
-sql/       Database scripts (DDL for STG, DWH, DM)  [to add]
-docs/      Project report and images                [to add]
-powerbi/   Power BI report (.pbix) and screenshots  [to add]
+sql/       Database scripts (DDL for STG, DWH, DM)  
+docs/      Project report and images                
+powerbi/   Power BI report (.pbix) and screenshots  
 ```
 
 ## How to run
