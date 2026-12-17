@@ -93,7 +93,6 @@ The data mart is a classic star schema (one fact table, four dimensions, all rel
 
 `powerbi/GoVentes_Dashboard.pbix` connects to `GoVentes_DM` and contains three pages with a shared filter bar (year, quarter, branch, product type; the filters apply to all pages) and page navigation in the header. Measures are documented in [`powerbi/MEASURES.md`](powerbi/MEASURES.md).
 
-> The images below are previews generated from the project data to document the layout. Replace them with screenshots from Power BI Desktop if you want exact renderings.
 
 ### 1. Overview
 
